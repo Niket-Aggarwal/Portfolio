@@ -24,8 +24,8 @@ const EXPERIENCE_DATA = [
   },
   {
     id: 3,
-    period: "2025 - Present",
-    role: "TEDxSSCBS (Organizing Crew)",
+    period: "2026 - Present",
+    role: "TEDxSSCBS (Logistics Head)",
     category: "Community",
     description:
       "actively contributing to TEDxSSCBS by supporting event planning, coordination and execution. Involved in sponsorship outreach to collaborating with teams to manage event operations and deliver impactful experiences",

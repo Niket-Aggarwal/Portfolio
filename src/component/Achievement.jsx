@@ -3,6 +3,7 @@ import { createPortal } from "react-dom";
 import { motion, AnimatePresence } from "motion/react";
 import { FiChevronDown, FiEye, FiX } from "react-icons/fi";
 import CMID from "../assets/achievement/CampusMantriID.png";
+import Cer from "../assets/achievement/GFG_Certificate.png";
 
 const ACHIEVEMENTS_DATA = [
   {
@@ -11,8 +12,8 @@ const ACHIEVEMENTS_DATA = [
     organization: "GeeksforGeeks",
     period: "June 2026 - November 2026",
     image: CMID,
-    certificate: null,
-    hasCertificate: false,
+    certificate: Cer,
+    hasCertificate: true,
     description:
       "Selected as a GeeksforGeeks Campus Mantri, contributing to the growth of the campus coding community through promotional activities, student engagement and awareness of technical resources and learning opportunities",
     points: [
