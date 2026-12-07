@@ -34,7 +34,7 @@ const EXPERIENCE_DATA = [
   },
   {
     id: 4,
-    period: "2025 — Present",
+    period: "2026 — Present",
     role: "Freelance Developer",
     category: "Current Focus",
     description:
