@@ -14,7 +14,7 @@ const EXPERIENCE_DATA = [
   },
   {
     id: 2,
-    period: "2025-present",
+    period: "2025 - present",
     role: "Bachelor of Science (Honours) in Computer Science",
     category: "Under Graduation",
     description:
@@ -34,12 +34,12 @@ const EXPERIENCE_DATA = [
   },
   {
     id: 4,
-    period: "2026 — Present",
+    period: "2026 - Present",
     role: "Freelance Developer",
-    category: "Current Focus",
+    category: "Part Time",
     description:
-      "building web applications using React, Node.js, Express, and MongoDB focused on clean architecture, responsive designs, and scalable backend services",
-    highlights: ["MERN Stack", "REST APIs", "Tailwind CSS"],
+      "building web applications using React, Node.js, Express and MongoDB focused on clean architecture, responsive designs and scalable backend services",
+    highlights: ["MERN Stack", "REST APIs", "Tailwind CSS", "SEO"],
     side: "right",
   },
 ];

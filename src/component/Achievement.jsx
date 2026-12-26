@@ -4,6 +4,8 @@ import { motion, AnimatePresence } from "motion/react";
 import { FiChevronDown, FiEye, FiX } from "react-icons/fi";
 import CMID from "../assets/achievement/CampusMantriID.png";
 import Cer from "../assets/achievement/GFG_Certificate.png";
+import Hack from "../assets/achievement/Hackcbs.png";
+import SANKET from "../assets/achievement/SAKET.png";
 
 const ACHIEVEMENTS_DATA = [
   {
@@ -15,14 +17,47 @@ const ACHIEVEMENTS_DATA = [
     certificate: Cer,
     hasCertificate: true,
     description:
-      "Selected as a GeeksforGeeks Campus Mantri, contributing to the growth of the campus coding community through promotional activities, student engagement and awareness of technical resources and learning opportunities",
+      "Selected as a GeeksforGeeks Campus Mantri, contributing to the growth of the campus coding community through promotional activities, student engagement and awareness of technical resources",
     points: [
       "Selected as a Campus Mantri for GeeksforGeeks, representing the platform within the college community",
       "Promoted GeeksforGeeks resources and technical learning opportunities among students",
       "Engaged with peers to encourage participation in coding activities, skill development and programming initiatives",
-      "Supported community outreach and promotional campaigns to increase awareness and student participation"
     ],
     highlights: ["Community Outreach", "Promotional Activities", "Student Engagement"],
+  },
+  {
+    id: 2,
+    role: "Participant",
+    organization: "HackCBS 9.O",
+    period: "31st October - 1st November 2026",
+    image: Hack,
+    certificate: null,
+    hasCertificate: false,
+    description:
+      "Participated in HackCBS 9.0, gaining hands-on exposure to competitive hackathon culture, collaborative problem-solving and innovative technology development",
+    points: [
+      "Worked on NeuroVision, an AI-powered Android application that assists visually impaired individuals through real-time object detection, spatial awareness and audio guidance",
+      "Explored on-device AI using YOLO and ONNX Runtime, along with Google Gemini for conversational scene understanding and voice assistance",
+      "Integrated features including OCR-based text recognition, turn-by-turn pedestrian navigation, NFC-based medicine reading and emergency SOS functionality",
+    ],
+    highlights: ["Hackathon Experiece", "AI/ML Development"]
+  },
+  {
+    id: 3,
+    role: "Volunteer",
+    organization: "SANKET2026 - Five Anchor Technologies",
+    period: "2026",
+    image: SANKET,
+    certificate: null,
+    hasCertificate: false,
+    description:
+      "Volunteered at SANKET 2026, a National Business Intelligence Challenge organized by Five Anchor Technologies, contributing to event promotion, marketing and student outreach",
+    points: [
+      "Contributed to marketing and promotional activities to increase awareness and participation in SANKET 2026",
+      "Conducted student outreach and promotional campaigns to encourage registrations and engagement",
+      "Gained practical exposure to event marketing, communication, teamwork"
+    ],
+    highlights: ["Event Marketing", "Student Outreach", "Promotional Campaigns"],
   }
 ];
 
@@ -231,7 +266,7 @@ const Achievement = () => {
       <div className="mx-auto w-full max-w-7xl">
         <SectionTitle
           title="Milestones & Recognition"
-          description="A showcase of hackathons, internships, leadership initiatives and competitive problem solving milestones"
+          description="A showcase of hackathons, internships and leadership initiatives milestones"
         />
         <div className="mt-12 space-y-6 sm:mt-16 sm:space-y-8">
           {ACHIEVEMENTS_DATA.map((achievement, index) => (
@@ -243,7 +278,7 @@ const Achievement = () => {
       </div>
       <AnimatePresence>
         {selectedCertificateImage && (
-          <CertificateModal certificateImage={selectedCertificateImage} onClose={() => setSelectedCertificateImage(null)}/>
+          <CertificateModal certificateImage={selectedCertificateImage} onClose={() => setSelectedCertificateImage(null)} />
         )}
       </AnimatePresence>
     </section>
