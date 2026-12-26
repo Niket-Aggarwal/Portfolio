@@ -21,8 +21,8 @@ const SOCIAL_LINKS = [
   },
   {
     name: "Email",
-    handle: "21.xiia.niketaggarwal@gmail.com",
-    url: "mailto:21.xiia.niketaggarwal@gmail.com",
+    handle: "niketaggarwal2208@gmail.com",
+    url: "mailto:niketaggarwal2208@gmail.com",
     icon: FiMail,
   },
 ];
